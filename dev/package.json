@@ -1,7 +1,0 @@
-{
-  "name": "skimmer-dev",
-  "private": true,
-  "description": "Dev tools for Skimmer: seed and test a throwaway local Immich.",
-  "type": "module",
-  "devDependencies": { "playwright-core": "1.65.2" }
-}
